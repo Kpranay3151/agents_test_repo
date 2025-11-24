@@ -5,7 +5,7 @@ class Calculator:
         """Returns the sum of a and b."""
         return a + b
 
-    def subtract(self, a, b):
+    def minus(self, a, b):
         """Returns the difference of a and b."""
         return a - b
 
